@@ -1,0 +1,7 @@
+{
+  "python.pythonPath": "venv/bin/python",
+  "docker.dockerComposeFiles": ["../docker-compose.yml"],
+  "docker.services": ["airflow-webserver"],
+  "docker.composeBuild": true,
+  "docker.composeUp": true
+}
